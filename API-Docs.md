@@ -5,7 +5,7 @@ Path: /api/category
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/category" | python -m json.tool
 
 Sample Response:
-
+```
 [
     {
         "iconPath": null,

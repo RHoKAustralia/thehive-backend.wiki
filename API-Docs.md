@@ -2,6 +2,7 @@
 
 ## Category
 Path: /api/category
+
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/category" | python -m json.tool
 
 Sample Response:
@@ -53,6 +54,9 @@ Sample Response:
 ## ServiceProvider
 
 Path: /api/serviceProvider
+Method: GET
+Headers: "Accept:application/json"
+
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/serviceProvider" | python -m json.tool
 
 Sample Response:

@@ -1,5 +1,8 @@
 # API Documentation
 
+## Server URL
+http://ec2-52-64-56-176.ap-southeast-2.compute.amazonaws.com
+
 ## Notes
 All API methods accessible to the app are GET methods.   
 For responses in JSON, add the "Accept:application/json" header.   
@@ -72,7 +75,7 @@ Paths:
 * api/serviceProvider (list)   
 * api/serviceProvider/show/$id (single service)   
 * api/serviceProvider/bycategory/$id (list, by category id)
-* api/serviceProvider/search?q=<query> (list, by search criteria)
+* api/serviceProvider/search?q=<query> (list, by search criteria) - Params: q = the query to search by
 * api/serviceProvider/whatsontoday (list, services on today)   
 
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/serviceProvider" | python -m json.tool   

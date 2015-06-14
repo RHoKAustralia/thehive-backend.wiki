@@ -4,8 +4,20 @@
 All API methods accessible to the app are GET methods.   
 For responses in JSON, add the "Accept:application/json" header.   
 
+## Methods
+* List of Categories:   api/category
+* Single Category:      api/category/show/$id
+* List of Services:     api/serviceProvider
+* Single Service:       api/serviceProvider/show/$id
+* Services by Category: api/serviceProvider/bycategory/$id
+* Search Services:      api/serviceProvider/search?q=<query> (by name, category and keyword)
+* Services on Today:    api/serviceProvider/whatsontoday
+
 ## Category
-Path: /api/category   
+Paths:
+* /api/category (list)   
+* api/category/show/$id (single category)   
+
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/category" | python -m json.tool
 
 Sample Response:
@@ -56,7 +68,13 @@ Sample Response:
 
 ## ServiceProvider
 
-Path: /api/serviceProvider   
+Paths:
+* api/serviceProvider (list)   
+* api/serviceProvider/show/$id (single service)   
+* api/serviceProvider/bycategory/$id (list, by category id)
+* api/serviceProvider/search?q=<query> (list, by search criteria)
+* api/serviceProvider/whatsontoday (list, services on today)   
+
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/serviceProvider" | python -m json.tool   
 
 Sample Response:

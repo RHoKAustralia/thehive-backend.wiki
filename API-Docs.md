@@ -1,8 +1,11 @@
 # API Documentation
 
-## Category
-Path: /api/category
+## Notes
+All API methods accessible to the app are GET methods.   
+For responses in JSON, add the "Accept:application/json" header.   
 
+## Category
+Path: /api/category   
 Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/category" | python -m json.tool
 
 Sample Response:
@@ -53,11 +56,8 @@ Sample Response:
 
 ## ServiceProvider
 
-Path: /api/serviceProvider
-Method: GET
-Headers: "Accept:application/json"
-
-Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/serviceProvider" | python -m json.tool
+Path: /api/serviceProvider   
+Sample cURL: curl -X GET -H "Accept:application/json" "http://localhost:8080/directory-service/api/serviceProvider" | python -m json.tool   
 
 Sample Response:
 ```
